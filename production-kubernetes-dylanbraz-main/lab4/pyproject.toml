@@ -1,0 +1,23 @@
+[tool.poetry]
+name = "src"
+version = "0.1.0"
+description = ""
+authors = ["dylanbraz <142269682+dylanbraz@users.noreply.github.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "~3.11"
+fastapi = {version = "^0.112.2", extras = ["standard"]}
+joblib = "1.4.2"
+scikit-learn = "1.5.2"
+fastapi-cache2 = { version = "0.1.9", extras = ["redis"] }
+python-multipart = "^0.0.12"
+
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3.2"
+ruff = "^0.6.2"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
